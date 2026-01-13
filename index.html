@@ -8,17 +8,29 @@
     <title>P1-CALCULADORA</title>
   </head>
   <body>
-    <div class="c_body">
-      <div class="c_screen">
-        <input id="screen" type="text" readonly />
+    <div class="calculator">
+      <div class="calculator_body">
+        <div class="calculator_screen">
+          <input id="screen" type="text" readonly />
+        </div>
+        <div class="calculator_buttons">
+          <button class="delete_button">AC</button><button class="delete_button">C/CE</button>
+          <button class="numeric_button">7</button><button class="numeric_button">8</button
+          ><button class="numeric_button">9</button><button class="operation_button">/</button>
+          <button class="numeric_button">4</button><button class="numeric_button">5</button
+          ><button class="numeric_button">6</button><button class="operation_button">*</button>
+          <button class="numeric_button">3</button><button class="numeric_button">2</button
+          ><button class="numeric_button">1</button><button class="operation_button">-</button>
+          <button class="numeric_button">0</button><button class="operation_button">.</button
+          ><button class="operation_button">=</button><button class="operation_button">+</button>
+        </div>
+        <button class="show_history_button">Historial</button>
       </div>
-      <div class="c_buttons">
-        <button class="button_d">AC</button><button class="button_d">C/CE</button> <button class="button_n">7</button
-        ><button class="button_n">8</button><button class="button_n">9</button><button class="button_o">/</button>
-        <button class="button_n">4</button><button class="button_n">5</button><button class="button_n">6</button
-        ><button class="button_o">*</button> <button class="button_n">3</button><button class="button_n">2</button
-        ><button class="button_n">1</button><button class="button_o">-</button> <button class="button_n">0</button
-        ><button class="button_o">.</button><button class="button_o">=</button><button class="button_o">+</button>
+      <div class="history_body" hidden>
+        <h1>HISTORIAL</h1>
+        <textarea id="historyInput" readonly rows="9"></textarea>
+        <button class="clean_history_button">Limpiar historial</button>
+        <button class="hide_history_button">Ocultar historial</button>
       </div>
     </div>
   </body>
